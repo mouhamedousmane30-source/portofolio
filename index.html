@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">MON PORTFOLIO</div>
+            <ul class="nav-menu">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À Propos</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#cv">CV</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+        <hr style="color: red;">
+    </nav>
+
+    <!-- Section Accueil -->
+    <section id="accueil" class="hero">
+        <div class="container">
+            <h1>Bienvenue sur mon Portfolio</h1>
+            <p>Je suis un développeur passionné créant des expériences digitales modernes et fonctionnelles</p>
+            <a href="#projets" class="btn">Découvrir mon travail</a>
+           
+        </div>
+    </section>
+
+    <!-- Section À Propos -->
+    <section id="apropos" class="about">
+        <div class="container">
+            <h1>À Propos de Moi</h1>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="sdm.jpg" alt="Photo de profil">
+                </div>
+                <div class="about-text">
+                    <h2>Qui suis-je ?</h2>
+                    <p>Je suis Mohamet Ousmane , un développeur web passionné avec plus de 5 ans d'expérience dans la création de sites web responsives et d'applications modernes.</p>
+                    <p>Ma passion est de transformer des problèmes complexes en designs simples et élégants qui offrent une excellente expérience utilisateur.</p>
+                    
+                    <h3>Mes Spécialités</h3>
+                    <ul>
+                        <li>Développement Front-end (HTML, CSS, JavaScript)</li>
+                        <li>Frameworks modernes (React, Vue.js)</li>
+                        <li>Design UI/UX</li>
+                        <li>Développement Back-end (Node.js, Python)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projets" class="projects">
+        <div class="container">
+            <h1>Mes Projets</h1>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">PROJET 1</div>
+                    <h3>Plateforme E-commerce</h3>
+                    <p>Site e-commerce responsive avec fonctionnalités de filtrage, panier et paiement sécurisé.</p>
+                    <a href="#" class="btn">Voir le projet</a>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-header">PROJET 2</div>
+                    <h3>Application Fitness</h3>
+                    <p>Application mobile pour suivre les entraînements, la nutrition et les progrès avec interface intuitive.</p>
+                    <a href="#" class="btn">Voir le projet</a>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-header">PROJET 3</div>
+                    <h3>Dashboard Analytics</h3>
+                    <p>Tableau de bord business intelligence avec visualisation de données en temps réel.</p>
+                    <a href="#" class="btn">Voir le projet</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section CV -->
+    <section id="cv" class="cv">
+        <div class="container">
+            <h1>Mon Curriculum Vitae</h1>
+            
+            <div class="cv-section">
+                <h2>Formation</h2>
+                <ul>
+                    <li>Bachelor en Informatique - Université de Technologie (2015-2019)</li>
+                    <li>Bootcamp Développement Web - Code Academy (2020)</li>
+                </ul>
+            </div>
+
+            <div class="cv-section">
+                <h2>Expérience Professionnelle</h2>
+                <ul>
+                    <li>Développeur Front-end Senior - Tech Solutions Inc. (2021-Présent)</li>
+                    <li>Développeur Web - Digital Creations Agency (2019-2021)</li>
+                    <li>Développeur Junior - Startup Innovations (2018-2019)</li>
+                </ul>
+            </div>
+
+            <div class="cv-section">
+                <h2>Compétences</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Compétence</th>
+                            <th>Niveau</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>HTML/CSS</td>
+                            <td>Expert</td>
+                        </tr>
+                        <tr>
+                            <td>JavaScript</td>
+                            <td>Expert</td>
+                        </tr>
+                        <tr>
+                            <td>React</td>
+                            <td>Avancé</td>
+                        </tr>
+                        <tr>
+                            <td>Node.js</td>
+                            <td>Intermédiaire</td>
+                        </tr>
+                        <tr>
+                            <td>UI/UX Design</td>
+                            <td>Intermédiaire</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h1>Contactez-moi</h1>
+            <div class="contact-content">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="nom">Nom Complet</label>
+                        <input type="text" id="nom" name="nom" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Adresse Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="sujet">Sujet</label>
+                        <select id="sujet" name="sujet" required>
+                            <option value="">Demande générale</option>
+                            <option value="collaboration">Collaboration sur projet</option>
+                            <option value="emploi">Opportunité d'emploi</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn">Envoyer le message</button>
+                </form>
+                
+                <div class="contact-info">
+                    <h2>Coordonnées</h2>
+                    <p>Email: contact@monportfolio.com</p>
+                    <p>Téléphone: (123) 456-7890</p>
+                    <p>Localisation: Paris, France</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2023 Mon Portfolio. Tous droits réservés.</p>
+            <div class="social-links">
+                <a href="#">LinkedIn</a>
+                <a href="#">GitHub</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
